@@ -1,0 +1,2 @@
+symbol,name,sector,score,price,prev_high,entry,stop,target1,risk_pct,t1_pct,rr,trail_ema9,rsi,vol_ratio,delivery_pct,volume_quality,atr_pct,dist_52w_pct,at_multiyear_high,market_cap_cr,turnover_cr,breakout,squeeze
+ARTEMISMED,Artemis Medicare Services Limited,Unmapped,27.0,329.5,336.0,337.68,322.69,361.67,4.44,7.1,1.6,328.0803624914481,54.76910689508252,0.5703072935171306,,—,3.639865700599828,13.014780723782232,False,,5.885350548682709,False,False
